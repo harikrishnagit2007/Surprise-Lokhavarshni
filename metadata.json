@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Surprise-Lokhavarshni",
+  "description": "An interactive birthday surprise web app for Lokhavarshni featuring a PIN lock, verification, bond meter, secret gifts, and memory balloons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
